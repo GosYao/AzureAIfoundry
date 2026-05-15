@@ -1,0 +1,23 @@
+# Copy to terraform.tfvars and fill in the FortiAIGate values before planning.
+
+location             = "eastus2"
+resource_group_name = "rg-aegis-foundry-demo-eus2"
+
+fortiaigate_base_url = "https://<fortiaigate-host>/v1/azure-foundry"
+fortiaigate_api_key  = "<fortiaigate-api-key>"
+
+foundry_deployment_name     = "aegis-gpt5-mini"
+foundry_model_name          = "gpt-5-mini"
+foundry_model_version       = "2025-08-07"
+foundry_deployment_sku      = "GlobalStandard"
+foundry_deployment_capacity = 1
+
+monthly_budget_amount = 100
+budget_contact_emails = []
+
+tags = {
+  project     = "AegisShield"
+  demo        = "AzureAIFoundry"
+  owner       = "GosYao"
+  cost-center = "azure-ai-demo"
+}
